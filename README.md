@@ -1,6 +1,9 @@
 # Wreck Yard — Physics Sandbox
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/zhuzihao130619-tech/physics-sandbox/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/zhuzihao130619-tech/physics-sandbox/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
-Entry for the MakeFUN bounty **best-physics-sandbox-game-20261129-0300** ($100, 50 places).
+Entry for the MakeFUN bounty [**best-physics-sandbox-game-20261129-0300**](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300) ($100, 50 places).
 
 A physics sandbox built on Matter.js: stack boxes, span planks, roll wheels, then
 smash it all with a wrecking ball or a bomb. Every point comes from knocking the
