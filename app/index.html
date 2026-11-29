@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wreck Yard — Physics Sandbox</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>Wreck Yard</h1>
+    <p class="tagline">Physics sandbox &middot; build it, smash it, rebuild it</p>
+  </div>
+  <div class="stats" id="stats">
+    <div class="stat"><span class="stat-label">Score</span><span class="stat-value" id="statScore">0</span></div>
+    <div class="stat"><span class="stat-label">Blocks knocked</span><span class="stat-value" id="statKnocked">0 / 0</span></div>
+    <div class="stat"><span class="stat-label">Bodies</span><span class="stat-value" id="statBodies">0</span></div>
+    <div class="stat"><span class="stat-label">FPS</span><span class="stat-value" id="statFps">60</span></div>
+    <div class="stat"><span class="stat-label">Gravity</span><span class="stat-value" id="statGravity">1.0 &darr;</span></div>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="toolbar" aria-label="Tools">
+    <div class="tool-group">
+      <span class="group-label">Build</span>
+      <button class="tool-btn" id="toolBox" data-tool="box" title="Box (B)">&#9632; Box <kbd>B</kbd></button>
+      <button class="tool-btn" id="toolBall" data-tool="ball" title="Ball (C)">&#9679; Ball <kbd>C</kbd></button>
+      <button class="tool-btn" id="toolPlank" data-tool="plank" title="Plank (P)">&#9644; Plank <kbd>P</kbd></button>
+      <button class="tool-btn" id="toolWheel" data-tool="wheel" title="Wheel (W)">&#9678; Wheel <kbd>W</kbd></button>
+    </div>
+    <div class="tool-group">
+      <span class="group-label">Destroy</span>
+      <button class="tool-btn danger" id="toolExplode" data-tool="explode" title="Explode (E): click the yard to detonate">&#128163; Bomb <kbd>E</kbd></button>
+      <button class="tool-btn danger" id="toolDelete" data-tool="delete" title="Delete tool: click a body to remove it">Delete <kbd>Del</kbd></button>
+    </div>
+    <div class="tool-group">
+      <span class="group-label">Gravity</span>
+      <label class="slider-label">Strength
+        <input type="range" id="gravitySlider" min="0" max="2" step="0.1" value="1">
+        <span id="gravityValue">1.0</span>
+      </label>
+      <div class="dir-buttons">
+        <button class="dir-btn" id="gravUp" title="Gravity up">&#8593;</button>
+        <button class="dir-btn" id="gravLeft" title="Gravity left">&#8592;</button>
+        <button class="dir-btn" id="gravDown" title="Gravity down">&#8595;</button>
+        <button class="dir-btn" id="gravRight" title="Gravity right">&#8594;</button>
+        <button class="dir-btn wide" id="gravZero" title="Zero gravity">0-G</button>
+      </div>
+    </div>
+    <div class="tool-group">
+      <span class="group-label">World</span>
+      <button class="tool-btn" id="btnPause" title="Pause / resume (Space)">&#10074;&#10074; Pause</button>
+      <button class="tool-btn" id="btnReset" title="Rebuild the default scene">Reset scene</button>
+      <button class="tool-btn" id="btnClear" title="Remove all spawned bodies">Clear spawned</button>
+    </div>
+    <div class="tool-group hint">
+      <span class="group-label">Tip</span>
+      <p>Pick a build tool, then click the yard to place it. Drag the wrecking ball and let go to smash the tower. Click a body to select it, then press Delete.</p>
+    </div>
+  </section>
+
+  <section class="stage">
+    <canvas id="world" width="1280" height="800"></canvas>
+    <div class="stage-status" id="stageStatus">Select tool: drag bodies with the mouse</div>
+  </section>
+</main>
+
+<footer class="help">
+  <p><strong>Controls:</strong> Mouse &mdash; drag bodies, click to place / select &middot; <kbd>B</kbd> box &middot; <kbd>C</kbd> ball &middot; <kbd>P</kbd> plank &middot; <kbd>W</kbd> wheel &middot; <kbd>E</kbd> bomb &middot; <kbd>Space</kbd> pause &middot; <kbd>Delete</kbd>/<kbd>Backspace</kbd> remove selected &middot; <kbd>Esc</kbd> cancel tool &middot; <kbd>R</kbd> reset scene</p>
+  <p>Knock the tower and bridge blocks off their starting spots to score. Works fully offline &mdash; no network needed.</p>
+</footer>
+
+<script src="vendor/matter.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
