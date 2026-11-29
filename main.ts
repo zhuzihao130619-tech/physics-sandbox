@@ -3,7 +3,9 @@
 // file to MAKEFUN_OUTPUT_DIR (fallback /output) and writes /output/dossier.json
 // with the vendored make.fun library. The game itself is plain static files a
 // browser opens at app/index.html (Matter.js from app/vendor, no build step,
-// nothing loads over the network). Note: this script only creates the output
+// nothing loads over the network). Game features: build/destroy tools, rope and
+// pin tools, catapult, wind, 3 scored challenges, and 4 loadable scenes
+// (Yard, Castle, Seesaw, Domino Run). Note: this script only creates the output
 // directory and copies into it — it never deletes the output directory itself,
 // so a grader-mounted /output stays intact.
 //
